@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Government School Guidance – Full-Stack Educational Website
 **From Tamil Nadu Government School to IIIT Kottayam**
 *"Your School Background Does Not Decide Your Future."*
@@ -168,3 +169,6 @@ Login attempt counting is kept in memory, so it resets when the backend restarts
 - The college section describes the *general* JEE Main pathway only and tells students to check official sites.
 - The "Prefer a short note?" form under the Google Form is an extra. It saves to your database so "View feedback" has data. The Google Form itself is untouched.
 - Bootstrap is loaded from the jsDelivr CDN, fonts from Google Fonts.
+=======
+# government-school-guidance---web
+>>>>>>> 2ef547ee13086c24411752d39448d93e6b91372e
